@@ -30,3 +30,26 @@ body{
     background-color: rgb(219, 232, 235);
     cursor: pointer;
 }
+
+#navbar{
+    border: solid;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(14, 12, 9);
+    
+}
+
+#navbar a{
+    text-decoration: none;
+    color: rgb(251, 247, 247);
+    padding: 10px;
+    font-size: 20px;
+}
+
+#navbar a:hover{
+    background-color: rgb(103, 9, 235);
+    cursor: pointer;
+}
+#navbar text{
+    background-color: aqua;
+}

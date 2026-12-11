@@ -1,5 +1,5 @@
 //alert("Hello from JS")
-const user=[{
+const users=[{
     "name":"Jane Doe",
     "gender":"Female",
     "image":"jane.png"
@@ -15,13 +15,13 @@ function toggleUser(){
     else curId=0;
 
 const userImage=document.getElementById("user-image");
-userImage.src=user[curId].image;
+userImage.src=users[curId].image;
 
 const userName=document.getElementById("user-name");
-userName.innerHTML=user[curId].name;
+userName.innerHTML=users[curId].name;
 
 const userGender=document.getElementById("user-gender");
-userGender.innerHTML=user[curId].gender;
+userGender.innerHTML=users[curId].gender;
 }
 
 function randomUser(){
